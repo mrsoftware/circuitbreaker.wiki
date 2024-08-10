@@ -1,3 +1,3 @@
 Welcome to the circuit breaker wiki!
 
-* Monitoring
+* [Monitoring](https://github.com/mrsoftware/circuitbreaker/wiki/Monitoring)
